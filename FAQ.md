@@ -62,5 +62,5 @@ $env:NO_PROXY    = "localhost,127.0.0.1,::1,.local"
 $env:NODE_USE_ENV_PROXY = "1"
 ```
 
-**NOTE:** Node.js requires to opt-in to enable the use of these variables with `NODE_USE_ENV_PROXY=1` (or `--use-env-proxy`) for 22.21+. The curl tool deliberately ignores uppercase `HTTP_PROXY` for security reasons.
+**NOTE:** Node.js requires to opt-in to enable the use of these variables with `NODE_USE_ENV_PROXY=1` (or `--use-env-proxy`) for 22.21+. The curl tool deliberately ignores uppercase `HTTP_PROXY` for security reasons, and can alternatively use the `--proxy` and `--noproxy` flags.
 </details>
